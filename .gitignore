@@ -22,3 +22,9 @@ artifacts/document/
 
 # Exported dashboards are reproducible; aggregate evidence lives in docs/evidence.
 outputs/
+*.pyc
+venv/
+.idea/
+.vscode/
+.claude/
+.directory
