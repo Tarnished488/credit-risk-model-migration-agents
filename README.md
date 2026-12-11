@@ -108,6 +108,10 @@ tests/
 
 See [docs/responsible_ai.md](docs/responsible_ai.md). In short: feature rows never go to the LLM (parity retries share only row IDs and scores of the worst-matching rows), numbers are computed by code and an LLM explanation cannot decide pass or fail, every claim cites its source, and approval means research use only, never production. Reviewer identity is self-declared and post-deployment monitoring is not built.
 
+## Use as a Claude Code skill
+
+[skills/credit-risk-model-migration/SKILL.md](skills/credit-risk-model-migration/SKILL.md) lets an agent such as Claude Code run the pipeline for you. The agent runs each stage and asks you for every gate decision. Copy the folder into `~/.claude/skills/` or into a project's `.claude/skills/`.
+
 ## AI tools used
 
 - DeepSeek is the LLM inside the Discover, Document, Redevelop and Validate agents.
@@ -115,4 +119,4 @@ See [docs/responsible_ai.md](docs/responsible_ai.md). In short: feature rows nev
 
 ## Licences
 
-Our code is original team work. The legacy notebooks are third-party Apache 2.0 works; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Datasets are not included; obtain them under their own terms.
+Our code is original team work, licensed under the Apache License 2.0 (see [LICENSE](LICENSE)). The legacy notebooks are third-party Apache 2.0 works; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Datasets are not included; obtain them under their own terms.

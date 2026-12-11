@@ -38,4 +38,4 @@
 
 The third-party notebooks are provided for model-discovery and migration research. Its ranking and performance statements belong to its original author and are not independent validation results. The data itself is not included; obtain it separately under the competition's or dataset's terms.
 
-This notice does not assign a license to the team's original code.
+The team's original code is licensed separately under the Apache License 2.0; see `LICENSE`.
